@@ -1,0 +1,1417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#24142F">
+
+<title>Zobia & Ubaid | Engagement Invitation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://maps.app.goo.gl/hyvd4YKptaQzZQgr9" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+:root {
+    --deep: #24142F;
+    --purple: #432653;
+    --mid: #75568A;
+    --lavender: #E9DFF0;
+    --light: #F8F5FA;
+    --silver: #BDAFC7;
+    --text: #33233C;
+
+    --heading: "Cormorant Garamond", serif;
+    --body: "DM Sans", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body);
+    background: var(--deep);
+    overflow-x: hidden;
+}
+
+button, a {
+    font-family: inherit;
+}
+
+/* =========================
+   PAGE TRANSITIONS
+========================= */
+
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+    animation: reveal .8s ease both;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   PAGE 01 - OPENING
+========================= */
+
+.opening {
+    background:
+        radial-gradient(
+            ellipse at center,
+            #513461,
+            #24142F 75%
+        );
+
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+.opening-frame {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+    border: 1px solid rgba(220,202,231,.4);
+
+    padding: 45px 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+.opening-frame::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid rgba(220,202,231,.15);
+    pointer-events: none;
+}
+
+.top-label,
+.opening-footer,
+.eyebrow,
+.page-header,
+.page-footer {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.top-label {
+    text-align: center;
+    color: var(--silver);
+}
+
+.opening-content {
+    text-align: center;
+    padding: 45px 0;
+}
+
+.monogram {
+    font-family: var(--heading);
+    font-size: clamp(90px, 13vw, 150px);
+    font-weight: 300;
+    line-height: 1;
+    color: #F1EAF5;
+    animation: fadeUp 1.2s ease both;
+}
+
+.monogram span {
+    color: #C8ACD8;
+    font-style: italic;
+}
+
+.thin-line {
+    height: 1px;
+    width: 70px;
+    background: var(--silver);
+    margin: 35px auto;
+}
+
+.opening-content h1 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 7vw, 80px);
+    font-weight: 300;
+}
+
+.opening-content h1 i {
+    color: #C8ACD8;
+}
+
+.opening-caption {
+    color: #CBBBD5;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.opening-subtitle {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 15px;
+    color: #D7C7E0;
+    text-transform: uppercase;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    justify-content: center;
+
+    padding: 17px 27px;
+    margin-top: 40px;
+
+    background: transparent;
+    border: 1px solid #C5A9D4;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: .35s;
+}
+
+.primary-btn:hover {
+    background: var(--lavender);
+    color: var(--deep);
+    transform: translateY(-3px);
+}
+
+.opening-footer {
+    display: flex;
+    justify-content: space-between;
+    color: var(--silver);
+}
+
+/* =========================
+   PAGE 02 - INVITATION
+========================= */
+
+.details {
+    background: linear-gradient(
+        135deg,
+        #FAF7FC,
+        #E9DFF0
+    );
+
+    padding: 35px 6%;
+    color: var(--text);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #D6C7DF;
+    color: #80678D;
+}
+
+.details-content {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.arabic {
+    font-size: 23px;
+    color: var(--purple);
+    margin-bottom: 40px;
+}
+
+.eyebrow {
+    color: #896F99;
+}
+
+.couple-names {
+    font-family: var(--heading);
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: 400;
+    color: var(--deep);
+    margin-top: 20px;
+}
+
+.couple-names span {
+    color: #A58AB5;
+    font-style: italic;
+}
+
+.ornament {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.ornament span:not(.diamond) {
+    width: 65px;
+    height: 1px;
+    background: #BCA8C8;
+}
+
+.diamond {
+    color: #9677A8;
+    font-size: 9px;
+}
+
+.event-heading {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--purple);
+}
+
+.message {
+    max-width: 490px;
+    margin: 22px auto 35px;
+    font-family: var(--heading);
+    font-size: 21px;
+    line-height: 1.7;
+    color: #725D7C;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    border-top: 1px solid #CBBAD6;
+    border-bottom: 1px solid #CBBAD6;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px 0;
+}
+
+.event-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.event-item + .event-item {
+    border-left: 1px solid #CBBAD6;
+}
+
+.label {
+    color: #90769E;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.event-item strong {
+    font-family: var(--heading);
+    font-size: 37px;
+    font-weight: 400;
+    color: var(--deep);
+}
+
+.event-item small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #806B8B;
+}
+
+.venue-preview {
+    margin-top: 30px;
+}
+
+.venue-preview p {
+    font-family: var(--heading);
+    font-size: 25px;
+    color: var(--purple);
+    margin-top: 10px;
+}
+
+.purple-btn {
+    background: var(--deep);
+    color: white;
+    border-color: var(--deep);
+}
+
+/* =========================
+   PAGE 03 - LOCATION
+========================= */
+
+.location {
+    background: var(--light);
+    padding: 35px 6%;
+}
+
+.location-content {
+    max-width: 900px;
+    width: 100%;
+    margin: auto;
+    padding: 55px 15px;
+    text-align: center;
+}
+
+.location-heading {
+    font-family: var(--heading);
+    font-size: clamp(60px, 9vw, 95px);
+    font-weight: 400;
+    color: var(--deep);
+    margin-top: 15px;
+}
+
+.location-heading i {
+    color: #9677A8;
+}
+
+.venue-info {
+    margin: 35px auto 25px;
+}
+
+.venue-info h3 {
+    font-family: var(--heading);
+    font-size: 34px;
+    color: var(--deep);
+    margin: 12px 0;
+}
+
+.venue-info p {
+    font-size: 13px;
+    color: #806D8B;
+    line-height: 1.7;
+}
+
+.map-box {
+    width: 100%;
+    height: 350px;
+    border: 1px solid #D0C1D9;
+    box-shadow: 0 15px 40px rgba(36,20,47,.08);
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #D6C7DF;
+    padding-top: 20px;
+    color: #80678D;
+}
+
+.page-footer button {
+    border: none;
+    background: transparent;
+    color: var(--purple);
+    cursor: pointer;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:650px) {
+
+    .opening {
+        padding: 12px;
+    }
+
+    .opening-frame {
+        min-height: calc(100vh - 24px);
+        padding: 30px 20px;
+    }
+
+    .opening-content {
+        padding: 30px 0;
+    }
+
+    .opening-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .details,
+    .location {
+        padding: 22px 18px;
+    }
+
+    .details-content,
+    .location-content {
+        padding: 45px 0;
+    }
+
+    .arabic {
+        font-size: 19px;
+    }
+
+    .message {
+        font-size: 19px;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .event-item + .event-item {
+        border-left: none;
+        border-top: 1px solid #CBBAD6;
+        padding-top: 20px;
+    }
+
+    .map-box {
+        height: 280px;
+    }
+
+    .page-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .page-footer button {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+/* ===========================
+   LUXURY INVITATION GATE
+=========================== */
+
+.opening-frame {
+    position: relative;
+    overflow: hidden;
+    perspective: 1600px;
+}
+
+.gate-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    perspective: 1600px;
+}
+
+.gate-door {
+    width: 50%;
+    height: 100%;
+    position: relative;
+
+    background:
+        linear-gradient(
+            145deg,
+            #513461,
+            #24142F 75%
+        );
+
+    border: 1px solid rgba(220,202,231,.4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition:
+        transform 1.8s cubic-bezier(.77,0,.18,1);
+
+    backface-visibility: hidden;
+}
+
+.gate-left {
+    transform-origin: left center;
+    border-right: 1px solid #BDAFC7;
+}
+
+.gate-right {
+    transform-origin: right center;
+    border-left: 1px solid #BDAFC7;
+}
+
+.gate-decoration {
+    font-family: var(--heading);
+    font-size: clamp(100px, 15vw, 180px);
+    color: rgba(235,220,245,.13);
+    font-style: italic;
+}
+
+.gate-monogram i {
+    color: #C9A9DB;
+}
+
+
+/* LUXURY WAX SEAL */
+
+.gate-center {
+    position: absolute;
+    z-index: 10;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition:
+        opacity .5s ease,
+        transform .6s ease;
+}
+
+.wax-seal {
+    width: 105px;
+    height: 105px;
+
+    border-radius: 50%;
+
+    border: 2px solid #E7D7ED;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #B99BCB,
+            #79558F 55%,
+            #432653 100%
+        );
+
+    box-shadow:
+        0 0 0 5px rgba(219,194,231,.12),
+        0 0 0 7px rgba(219,194,231,.35),
+        0 12px 30px rgba(0,0,0,.3),
+        inset 0 2px 8px rgba(255,255,255,.3),
+        inset 0 -5px 10px rgba(30,10,40,.3);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+.seal-inner {
+    width: 78px;
+    height: 78px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.seal-flower {
+    font-size: 39px;
+    color: #F8EEF9;
+
+    text-shadow:
+        0 2px 5px rgba(30,10,40,.5);
+}
+
+.wax-seal:hover {
+    transform: scale(1.1) rotate(-8deg);
+
+    box-shadow:
+        0 0 0 7px rgba(219,194,231,.2),
+        0 15px 35px rgba(0,0,0,.4);
+}
+
+.wax-seal:active {
+    transform: scale(.92);
+}
+
+
+/* PREMIUM HEART WAX SEAL */
+
+.wax-seal {
+    width: 112px;
+    height: 112px;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid #E8D8F0;
+
+    background:
+        radial-gradient(
+            circle at 35% 28%,
+            #D1B7DF 0%,
+            #A47DB8 28%,
+            #79528F 65%,
+            #432653 100%
+        );
+
+    box-shadow:
+        0 0 0 3px #795A8A,
+        0 0 0 5px rgba(235,218,245,.65),
+        0 0 0 8px rgba(177,143,196,.25),
+        0 12px 28px rgba(0,0,0,.35),
+        inset 0 3px 8px rgba(255,255,255,.4),
+        inset 0 -7px 12px rgba(40,15,55,.4);
+
+    cursor: pointer;
+
+    transition: .4s ease;
+}
+
+/* INNER EMBOSSED RING */
+
+.seal-inner {
+    width: 82px;
+    height: 82px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,.7);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        inset 0 2px 5px rgba(255,255,255,.2),
+        0 2px 4px rgba(40,15,55,.2);
+}
+
+/* HEART */
+
+.seal-heart {
+    width: 37px;
+    height: 37px;
+
+    color: #FFF8FF;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(40,15,55,.4));
+
+    transition: transform .4s ease;
+}
+
+/* HOVER EFFECT */
+
+.wax-seal:hover {
+    transform: scale(1.12) rotate(-5deg);
+
+    box-shadow:
+        0 0 0 3px #795A8A,
+        0 0 0 6px #E8D8F0,
+        0 0 0 10px rgba(177,143,196,.3),
+        0 15px 35px rgba(0,0,0,.4);
+}
+
+.wax-seal:hover .seal-heart {
+    transform: scale(1.15);
+}
+
+.wax-seal:active {
+    transform: scale(.94);
+}
+
+
+
+/* GATE OPEN ANIMATION */
+
+.gate-overlay.gate-open .gate-left {
+    transform: rotateY(-110deg);
+}
+
+.gate-overlay.gate-open .gate-right {
+    transform: rotateY(110deg);
+}
+
+.gate-overlay.gate-open {
+    pointer-events: none;
+}
+
+.gate-overlay.gate-open .gate-center {
+    opacity: 0;
+}
+
+
+/* ===========================
+   FALLING FLOWER PETALS
+=========================== */
+
+.petals-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 100;
+}
+
+.petal {
+    position: absolute;
+    top: -50px;
+
+    color: #D9BCE8;
+
+    opacity: 0;
+    font-size: 20px;
+
+    animation: fallingPetal linear forwards;
+
+    filter: drop-shadow(0 2px 4px rgba(40,20,50,.15));
+}
+
+@keyframes fallingPetal {
+
+    0% {
+        transform: translate3d(0,-30px,0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: .9;
+    }
+
+    50% {
+        transform: translate3d(70px,50vh,0) rotate(180deg);
+    }
+
+    100% {
+        transform: translate3d(-50px,110vh,0) rotate(420deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* ===========================
+   PAGE 2 & 3 BACKGROUND
+=========================== */
+
+.details,
+.location {
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #F0E5F5 0%,
+            #F8F5FA 65%,
+            #E9DFF0 100%
+        );
+}
+
+
+/* MOBILE GATE */
+
+@media(max-width:650px) {
+
+    .gate-decoration {
+        font-size: 100px;
+    }
+
+    .gate-monogram {
+        font-size: 65px;
+    }
+
+    .gate-center p {
+        font-size: 8px;
+    }
+
+    .gate-button {
+        padding: 14px 17px;
+        font-size: 9px;
+    }
+
+}
+
+
+/* PAGE 2 & 3 - DARK PURPLE THEME */
+
+.details,
+.location {
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            #513461 0%,
+            #352044 55%,
+            #24142F 100%
+        );
+
+    color: #F8F0FC;
+}
+
+/* Headings */
+
+.couple-names,
+.location-heading,
+.event-item strong,
+.venue-info h3 {
+    color: #F8F0FC;
+}
+
+/* Secondary text */
+
+.eyebrow,
+.label,
+.event-item small,
+.message,
+.venue-info p {
+    color: #D2BEDF;
+}
+
+/* Borders */
+
+.page-header,
+.page-footer {
+    border-color: rgba(220,202,231,.3);
+    color: #D2BEDF;
+}
+
+.event-grid {
+    border-color: rgba(220,202,231,.4);
+}
+
+.event-item + .event-item {
+    border-color: rgba(220,202,231,.4);
+}
+
+.ornament span:not(.diamond) {
+    background: #BDAFC7;
+}
+
+.diamond {
+    color: #D8BCE8;
+}
+
+/* Venue preview */
+
+.venue-preview p {
+    color: #F0E4F6;
+}
+
+/* Navigation */
+
+.page-footer button {
+    color: #E9DFF0;
+}
+
+/* Map border */
+
+.map-box {
+    border-color: #A88BB9;
+}
+
+/* WHITE TEXT - PAGE 2 */
+
+.event-heading,
+.message {
+    color: #FFFFFF !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     PAGE 01: OPENING
+========================= -->
+
+
+<section class="page opening active" id="page1">
+
+    <div class="opening-frame">
+
+        <!-- EXISTING OPENING CONTENT -->
+
+        <div class="top-label">
+            A CELEBRATION OF LOVE
+        </div>
+
+        <div class="opening-content">
+
+            <div class="monogram">
+                Z<span>&</span>U
+            </div>
+
+            <div class="thin-line"></div>
+
+            <p class="opening-caption">
+                TOGETHER WITH THEIR FAMILIES
+            </p>
+
+            <h2>25 DECEMBER 2026</h2>
+
+            <p class="opening-subtitle">
+                Engagement Ceremony
+            </p>
+
+            <button class="primary-btn" onclick="goToPage(2)">
+                OPEN INVITATION <span>↗</span>
+            </button>
+
+        </div>
+
+        <div class="opening-footer">
+            <span>25 DECEMBER 2026</span>
+            <span>KINDLY JOIN US</span>
+        </div>
+
+
+        <!-- ANIMATED INVITATION GATE -->
+
+        <div class="gate-overlay" id="gateOverlay">
+
+            <div class="gate-door gate-left">
+                <div class="gate-decoration">Z</div>
+            </div>
+
+            <div class="gate-door gate-right">
+                <div class="gate-decoration">U</div>
+            </div>
+
+            
+        <div class="gate-center">
+
+            
+<button
+    class="wax-seal"
+    onclick="openGate()"
+    aria-label="Open invitation">
+
+    <span class="seal-inner">
+
+        <svg class="seal-heart"
+             viewBox="0 0 100 100"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path
+                d="M50 83
+                   C42 74 13 53 13 32
+                   C13 7 43 4 50 28
+                   C57 4 87 7 87 32
+                   C87 53 58 74 50 83Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linejoin="round"/>
+
+        </svg>
+
+    </span>
+
+</button>
+
+
+        </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FALLING FLOWERS -->
+
+<div class="petals-container" id="petalsContainer"></div>
+
+
+
+<!-- =========================
+     PAGE 02: DETAILS
+========================= -->
+
+<section class="page details" id="page2">
+
+    <header class="page-header">
+        <span>THE INVITATION</span>
+        <span>02 — 03</span>
+    </header>
+
+    <div class="details-content">
+
+        <p class="arabic">
+            بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+        </p>
+
+        <p class="eyebrow">
+            YOU ARE CORDIALLY INVITED
+        </p>
+
+        <h2 class="couple-names">
+            Zobia <span>&</span> Ubaid
+        </h2>
+
+        <div class="ornament">
+            <span></span>
+            <span class="diamond">◆</span>
+            <span></span>
+        </div>
+
+        <p class="event-heading">
+            ENGAGEMENT CEREMONY
+        </p>
+
+        <p class="message">
+            With the blessings of Almighty Allah
+            and the love of our families,
+            we warmly invite you to join us
+            in celebrating this beautiful occasion.
+        </p>
+
+        <h3 class="note">
+            LADIES GATHERING ONLY
+        </h3>
+
+        <div class="event-grid">
+
+            <div class="event-item">
+                <span class="label">DATE</span>
+                <strong>25</strong>
+                <small>DECEMBER 2026</small>
+            </div>
+
+            <div class="event-item">
+                <span class="label">TIME</span>
+                <strong>10:00</strong>
+                <small>IN THE EVENING</small>
+            </div>
+
+            <div class="event-item">
+                <span class="label">OCCASION</span>
+                <strong>Engagement</strong>
+                <small>CELEBRATION</small>
+            </div>
+
+        </div>
+
+        <div class="venue-preview">
+            <span class="label">VENUE</span>
+            <p id="venuePreview">Roshelle Banquet</p>
+        </div>
+
+        <button
+            class="primary-btn purple-btn"
+            onclick="goToPage(3)">
+
+            VIEW EVENT LOCATION <span>↗</span>
+
+        </button>
+
+    </div>
+
+    <footer class="page-footer">
+
+        <button onclick="goToPage(1)">
+            ← BACK
+        </button>
+
+        <span>ZOBIA & UBAID</span>
+
+        <button onclick="goToPage(3)">
+            NEXT →
+        </button>
+
+    </footer>
+
+</section>
+
+
+<!-- =========================
+     PAGE 03: LOCATION
+========================= -->
+
+<section class="page location" id="page3">
+
+    <header class="page-header">
+        <span>FIND YOUR WAY</span>
+        <span>03 — 03</span>
+    </header>
+
+    <div class="location-content">
+
+        <p class="eyebrow">
+            WE LOOK FORWARD TO WELCOMING YOU
+        </p>
+
+        <h2 class="location-heading">
+            The <i>Location</i>
+        </h2>
+
+        <div class="ornament">
+            <span></span>
+            <span class="diamond">◆</span>
+            <span></span>
+        </div>
+
+        <div class="venue-info">
+
+            <span class="label">EVENT VENUE</span>
+
+            <h3 id="venueName">
+                Roshelle Banquet
+            </h3>
+
+            <p id="venueAddress">
+                Roshelle Banquet, Sir Shah Muhammad Suleman Rd, Nazimabad No. 4, Karachi
+            </p>
+
+        </div>
+
+        <div class="map-box">
+
+            <iframe
+                id="googleMap"
+                src="https://maps.app.goo.gl/hyvd4YKptaQzZQgr9"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <a
+            href="https://maps.app.goo.gl/hyvd4YKptaQzZQgr9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="primary-btn purple-btn"
+            id="directionsButton">
+
+            GET DIRECTIONS <span>↗</span>
+
+        </a>
+
+    </div>
+
+    <footer class="page-footer">
+
+        <button onclick="goToPage(2)">
+            ← BACK
+        </button>
+
+        <span>25 DECEMBER 2026</span>
+
+        <button onclick="goToPage(1)">
+            HOME ↗
+        </button>
+
+    </footer>
+
+</section>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+// PAGE NAVIGATION
+
+function goToPage(pageNumber) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    const selectedPage = document.getElementById(
+        "page" + pageNumber
+    );
+
+    selectedPage.classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    history.replaceState(
+        null,
+        "",
+        "#page" + pageNumber
+    );
+
+}
+
+
+/* ===========================
+   OPEN INVITATION GATE
+=========================== */
+
+function openGate() {
+
+    const gate = document.getElementById("gateOverlay");
+
+    gate.classList.add("gate-open");
+
+    createFallingFlowers();
+
+    // Remove gate after opening animation
+
+    setTimeout(() => {
+        gate.style.display = "none";
+    }, 2000);
+
+}
+
+
+/* ===========================
+   FLOWER PETAL ANIMATION
+=========================== */
+
+function createFallingFlowers() {
+
+    const container =
+        document.getElementById("petalsContainer");
+
+    const flowers = ["✿", "❀", "✾", "❋"];
+
+    // Create falling petals
+
+    for (let i = 0; i < 45; i++) {
+
+        const petal = document.createElement("span");
+
+        petal.className = "petal";
+
+        petal.textContent =
+            flowers[Math.floor(Math.random() * flowers.length)];
+
+        petal.style.left =
+            Math.random() * 100 + "vw";
+
+        petal.style.fontSize =
+            (12 + Math.random() * 18) + "px";
+
+        petal.style.animationDuration =
+            (5 + Math.random() * 7) + "s";
+
+        petal.style.animationDelay =
+            (Math.random() * 3) + "s";
+
+        container.appendChild(petal);
+
+        // Remove after animation
+
+        setTimeout(() => {
+            petal.remove();
+        }, 12000);
+
+    }
+
+}
+
+// EVENT CONFIGURATION
+
+
+const event = {
+    venueName: "Roshelle Banquet",
+
+    venueAddress:
+    "Roshelle Banquet, Sir Shah Muhammad Suleman Rd, Nazimabad No. 4, Karachi",
+
+    mapQuery:
+    "Roshelle Banquet, Sir Shah Muhammad Suleman Road, Nazimabad No. 4, Karachi"
+};
+
+
+// Update venue information
+
+document.getElementById("venueName").textContent =
+    event.venueName;
+
+document.getElementById("venueAddress").textContent =
+    event.venueAddress;
+
+document.getElementById("venuePreview").textContent =
+    event.venueName;
+
+
+// Google Maps Embed
+
+const locationQuery = encodeURIComponent(event.mapQuery);
+
+document.getElementById("googleMap").src =
+    `https://maps.google.com/maps?q=${locationQuery}&output=embed`;
+
+
+// Get Directions
+
+document.getElementById("directionsButton").href =
+    `https://www.google.com/maps/dir/?api=1&destination=${locationQuery}`;
+
+
+
+// OPEN PAGE FROM URL HASH
+
+window.addEventListener("DOMContentLoaded", () => {
+
+    const pageNumber = Number(
+        window.location.hash.replace("#page", "")
+    );
+
+    if (pageNumber >= 1 && pageNumber <= 3) {
+        goToPage(pageNumber);
+    }
+
+});
+
+</script>
+
+</body>
+</html>
